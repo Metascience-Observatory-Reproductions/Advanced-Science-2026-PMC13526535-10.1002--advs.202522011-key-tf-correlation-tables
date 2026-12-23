@@ -1,0 +1,4 @@
+columns tested: 1667
+('Supp. Table 2_RV.xlsx', 'a.Key TF of each cluster', 2, 'legacy42', 0, np.float64(0.6101899999999997), np.float64(0.3786900000000002), np.float64(7.771561172376096e-16))
+('Supp. Table 2_RV.xlsx', 'a.Key TF of each cluster', 3, 'legacy42', 91, np.float64(-6.938893903907228e-18), np.float64(0.05), np.float64(5.551115123125783e-17))
+('Supp. Table 9_RV.xlsx', 'a.Key eRegulons', 3, 'pcg42', 127, np.float64(8.12647594937467e-05), np.float64(0.049824133888630516), np.float64(4.0647340215839434e-05))
