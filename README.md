@@ -108,7 +108,7 @@ The Results cite them for the SCENIC+ gene regulatory networks:
 - Mouse pancreas (Results): "Using TF expression and regulon (TF‐region‐gene link) activity (Figure S1f) we
   identified key TFs within each cluster (Table S2a) and mapped their interactions." and "Other endocrine
   lineages contained far fewer TFs by comparison (Table S2a)."
-- Mouse intestine (Results): "SCENIC + analysis identified 121 activating TFs across these lineages (Figure
+- Mouse intestine (Results): "SCENIC+ analysis identified 121 activating TFs across these lineages (Figure
   S7d; Table S8) and enabled reconstruction of lineage‐specific GRNs (Figure 4b‐d; Figure S7e‐h; Table S9a)."
 
 The Methods (Gene Regulatory Network Inference With SCENIC+) say: "Per‐cell regulon activity was quantified
@@ -118,7 +118,9 @@ generated in this study have been deposited in the GEO database and are availabl
 GSE342091."
 
 We searched the article for "simulat", "random", "synthetic", "seed", "hypothetical", "illustrat" and
-"example". The only simulation or randomisation it describes concerns the CellOracle knockouts ("Observed
+"example". The simulation or randomisation it describes concerns the proteomics ("Missing values were
+imputed from a Gaussian distribution (width = 0.3, downshift = 1.8)" and "two‐sample Student's t‐test with
+permutation‐based FDR control"), the Mantel tests ("permutation p") and the CellOracle knockouts ("Observed
 and randomized perturbation scores were compared at matched grid points using two‐sided Wilcoxon
 signed‐rank tests with Bonferroni correction." and "Cell‐state transitions were simulated using the
 CellOracle Markov‐chain framework"), not Tables S2a or S9a.
